@@ -346,3 +346,19 @@ layers:
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
+- p: [1, 2]
+  k: Sft+Q
+- p: [2, 3]
+  k: Sft+W
+- p: [3, 4]
+  k: Sft+E
+- p: [4, 5]
+  k: Sft+R
+- p: [17, 18]
+  k: Sft+T
+- p: [9, 10]
+  k: Sft+O
+- p: [10, 11]
+  k: Sft+P
+- p: [36, 37]
+  k: B
