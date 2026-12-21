@@ -66,7 +66,7 @@
 
             #binding-cells = <2>;
             quick-tap-ms = <0>;
-            tapping-term-ms = <500>;
+            tapping-term-ms = <300>;
             flavor = "tap-preferred";
         };
 
@@ -102,6 +102,46 @@
         softoff {
             bindings = <&soft_off>;
             key-positions = <1 15 29>;
+        };
+
+        qQ {
+            bindings = <&kp LS(Q)>;
+            key-positions = <1 2>;
+        };
+
+        wW {
+            bindings = <&kp LS(W)>;
+            key-positions = <2 3>;
+        };
+
+        eE {
+            bindings = <&kp LS(E)>;
+            key-positions = <3 4>;
+        };
+
+        rR {
+            bindings = <&kp LS(R)>;
+            key-positions = <4 5>;
+        };
+
+        tT {
+            bindings = <&kp LS(T)>;
+            key-positions = <17 18>;
+        };
+
+        oO {
+            bindings = <&kp LS(O)>;
+            key-positions = <9 10>;
+        };
+
+        pP {
+            bindings = <&kp LS(P)>;
+            key-positions = <10 11>;
+        };
+
+        nb {
+            bindings = <&kp B>;
+            key-positions = <36 37>;
         };
     };
 
