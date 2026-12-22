@@ -363,7 +363,7 @@ combos:
 - p: [24, 23]
   k: {t: '$$mdi:keyboard-return$$', type: enter}
 - p: [37, 38]
-  k: $$mdi:apple-keyboard-control$$
+  k: LANG1
 - p: [31, 32]
   k: Sft+Ctl+V
 - p: [31, 30]
