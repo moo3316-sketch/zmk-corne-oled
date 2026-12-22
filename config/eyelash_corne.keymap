@@ -145,7 +145,7 @@
         };
 
         lang {
-            bindings = <&kp RCTRL>;
+            bindings = <&kp LANG1>;
             key-positions = <37 38>;
         };
 
