@@ -158,6 +158,21 @@
             bindings = <&kp LC(C)>;
             key-positions = <31 30>;
         };
+
+        bt1 {
+            bindings = <&bt BT_SEL 0>;
+            key-positions = <5 4 7 8>;
+        };
+
+        bt2 {
+            bindings = <&bt BT_SEL 1>;
+            key-positions = <18 17 22 23>;
+        };
+
+        bt3 {
+            bindings = <&bt BT_SEL 2>;
+            key-positions = <33 32 36 37>;
+        };
     };
 
     macros {
